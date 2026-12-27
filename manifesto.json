@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.6",
-  "notas": "Adultos fora do Continuar assistindo e indicador de buffer:- Titulos adultos nunca aparecem no Continuar assistindo da tela inicial- Buffer visivel no player: barrinha de carregado e selo com os segundos a frente (e aviso Bufferizando)",
-  "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.6/Setup-SoroTV-0.9.6.exe",
-  "sha256": "d6c83f71533e064b7f3850bfe9f6b36959fd9d7bb06b35913838ceebca060e67",
+  "versao": "0.9.7",
+  "notas": "Comeca do zero e Continuar com maximo 10:- Abrir filme/serie/episodio pelo catalogo sempre comeca do zero- Continuar assistindo limitado a 10 titulos",
+  "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.7/Setup-SoroTV-0.9.7.exe",
+  "sha256": "1cacb3a2fe09d8f701ec377a424e6de22b094424f81fe57f4b7b1e7c83311d01",
   "obrigatoria": false
 }
