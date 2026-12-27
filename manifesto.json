@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.5",
-  "notas": "Volume no preview e melhorias nos Adultos:- Volume (botao e deslize) na barra do preview- Formato/codec nao suportado abre sozinho no player do programa- Preview pausado sem tela preta de intro",
-  "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.5/Setup-SoroTV-0.9.5.exe",
-  "sha256": "8f62fa63a13ddb9a379d2470aa39e268728eb6bf0073bb91a8a812abe00f7577",
+  "versao": "0.9.6",
+  "notas": "Adultos fora do Continuar assistindo e indicador de buffer:- Titulos adultos nunca aparecem no Continuar assistindo da tela inicial- Buffer visivel no player: barrinha de carregado e selo com os segundos a frente (e aviso Bufferizando)",
+  "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.6/Setup-SoroTV-0.9.6.exe",
+  "sha256": "d6c83f71533e064b7f3850bfe9f6b36959fd9d7bb06b35913838ceebca060e67",
   "obrigatoria": false
 }
