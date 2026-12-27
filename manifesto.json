@@ -2,6 +2,6 @@
   "versao": "0.9.5",
   "notas": "Volume no preview e melhorias nos Adultos:- Volume (botao e deslize) na barra do preview- Formato/codec nao suportado abre sozinho no player do programa- Preview pausado sem tela preta de intro",
   "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.5/Setup-SoroTV-0.9.5.exe",
-  "sha256": "fadebbcab119cb36a726b85b9cf225835847a8cf8aed920ffd7661009401d613",
+  "sha256": "8f62fa63a13ddb9a379d2470aa39e268728eb6bf0073bb91a8a812abe00f7577",
   "obrigatoria": false
 }
