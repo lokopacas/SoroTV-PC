@@ -1,0 +1,7 @@
+{
+  "versao": "0.9.4",
+  "notas": "Primeira versao publica com atualizacoes automaticas.\n- Preview de filme/serie/canal com informacoes ao lado do player\n- Categoria Adultos agrupada\n- Painel Minha conta com assinatura e pagamentos\n- Home adaptativa, sem rolagem horizontal",
+  "setup_url": "https://github.com/lokopacas/SoroTV-PC/releases/download/v0.9.4/Setup-SoroTV-0.9.4.exe",
+  "sha256": "780e8ba4281ab01238dd2d0c4c33e380e89fe67b79e7a48243b8037a87a3183e",
+  "obrigatoria": false
+}
